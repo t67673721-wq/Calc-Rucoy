@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Calculadora Rucoy: skill y farm</title>
+<link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACg0lEQVR4nO3dMUpDQRRAUaMuRQs7MWDrghQE12DtnixsJWDpZizszej9TBJzTv35meLymsefrC7WVyfwV6e7PgCHTUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJLzXR+A39m8vm595vrubsJJvplAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQycodiftjZM814m3zsfWZ+8eHRX7LBCIREImASAREIiASAZEIiERAJAIiERCJgEh8FzbJIe65RphAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiV3YAv7rnmuECUQiIBIBkQiIREAkAiIREImASAREIiASAZHYhW1xzHuuESYQiYBIBEQiIBIBkQiIREAkAiIREImASAREctS7MHuuzgQiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIpu7C3l8uF3nPzdPn1mfsueYwgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJKpu7CRHdZS+7IR9lydCUQiIBIBkQiIREAkAiIREImASAREIiASAZGsLtZXuz7Dr43sy0b2bnQmEImASAREIiASAZEIiERAJAIiERCJgEgERDL1u7Dn27NF3jPz+zI7tZ+ZQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMnUXdhM+3Yf439lApEIiERAJAIiERCJgEgERCIgEgGRCIhEQCSL3ZHo3sLjZAKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkB/l/YewPE4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgki/27UL4myPxOQAAAABJRU5ErkJggg==">
+<link rel="apple-touch-icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACg0lEQVR4nO3dMUpDQRRAUaMuRQs7MWDrghQE12DtnixsJWDpZizszej9TBJzTv35meLymsefrC7WVyfwV6e7PgCHTUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJLzXR+A39m8vm595vrubsJJvplAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQycodiftjZM814m3zsfWZ+8eHRX7LBCIREImASAREIiASAZEIiERAJAIiERCJgEh8FzbJIe65RphAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiV3YAv7rnmuECUQiIBIBkQiIREAkAiIREImASAREIiASAZHYhW1xzHuuESYQiYBIBEQiIBIBkQiIREAkAiIREImASAREctS7MHuuzgQiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIpu7C3l8uF3nPzdPn1mfsueYwgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJKpu7CRHdZS+7IR9lydCUQiIBIBkQiIREAkAiIREImASAREIiASAZGsLtZXuz7Dr43sy0b2bnQmEImASAREIiASAZEIiERAJAIiERCJgEgERDL1u7Dn27NF3jPz+zI7tZ+ZQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMnUXdhM+3Yf439lApEIiERAJAIiERCJgEgERCIgEgGRCIhEQCSL3ZHo3sLjZAKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkB/l/YewPE4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgki/27UL4myPxOQAAAABJRU5ErkJggg==">
+<meta name="claude:search" content="Calculadora de Rucoy Online para saber cuánto tiempo tardas en subir skill, subir de nivel o juntar oro. Recomienda qué mob matar para skill o level y trae tabla de vida y XP, con stamina verde, Online Training, offline, botellas y eventos.">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@600&family=Nunito+Sans:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#e8efe0;--card:#fbfdf7;--ink:#1d2b22;--mut:#526357;--line:#9db08f;--acc:#2f6b3a;--hud:#243329;--hudink:#f4f8ec;--gold:#f2c14e;box-sizing:border-box;padding:env(safe-area-inset-top,0) 0 env(safe-area-inset-bottom,0)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;--bg:#141c17;--card:#1d2921;--ink:#e8f0e2;--mut:#a5b7a6;--line:#46594a;--acc:#8fd07f;--hud:#0e1510}}
+:root[data-theme=dark]{color-scheme:dark;--bg:#141c17;--card:#1d2921;--ink:#e8f0e2;--mut:#a5b7a6;--line:#46594a;--acc:#8fd07f;--hud:#0e1510}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 "Nunito Sans",sans-serif}
+main{max-width:760px;margin:auto;padding:16px}h1,h2,.big{font-family:"Pixelify Sans",monospace;margin:0}h1{font-size:2rem}h2{font-size:1.35rem;margin-bottom:8px}
+section{background:var(--card);border:3px solid var(--line);border-radius:4px;padding:14px;margin-top:14px}
+.g{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:10px;align-items:end}
+label{font-size:.85rem;color:var(--mut)}input,select{display:block;width:100%;font:inherit;padding:7px;background:var(--bg);color:var(--ink);border:2px solid var(--line);border-radius:3px}
+:focus-visible{outline:3px solid var(--gold)}
+.hud{background:var(--hud);color:var(--hudink);padding:14px;margin-top:12px;border-radius:4px}.big{font-size:2.1rem;color:var(--gold)}
+.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem}td,th{padding:5px 8px;text-align:right;border-bottom:1px solid var(--line)}td:first-child,th:first-child{text-align:left}
+small{display:block;font-size:.75rem}h3{margin:12px 0 4px;font-size:1rem}p.n{font-size:.83rem;color:var(--mut)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);display:grid;grid-template-columns:repeat(5,1fr);gap:4px;background:var(--bg);padding:8px 0;z-index:5}
+nav a{font-size:.9rem!important}nav a,.go{text-align:center;padding:9px 6px;border:3px solid var(--line);border-radius:4px;color:var(--ink);text-decoration:none;font:600 1rem "Pixelify Sans",monospace;background:var(--card)}
+nav a[aria-current]{background:var(--hud);color:var(--gold);border-color:var(--gold)}.go{display:inline-block;margin-right:6px;padding:9px 14px}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.warn{border-left:4px solid var(--gold);padding-left:8px}button.go{cursor:pointer;margin-top:8px}
+span.warn{display:block}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px}.cards>div{border:1px solid var(--line);border-radius:3px;padding:8px}.cards h3{margin-top:0}.t{font-size:.7rem;font-style:normal;opacity:.75}
+.seg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:10px}
+.seg button{font:700 1rem "Pixelify Sans",monospace;padding:10px 2px;background:transparent;color:inherit;border:3px solid var(--line);border-radius:4px;cursor:pointer}
+.seg button[aria-pressed=true]{background:var(--hud);color:var(--gold);border-color:var(--gold)}
+.seg small{display:block;font:400 .72rem sans-serif}
+summary{cursor:pointer;padding:8px 0;font-weight:700}#sum a{color:inherit}
+</style></head><body><main>
+<h1><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAMAAAADACAIAAADdvvtQAAACg0lEQVR4nO3dMUpDQRRAUaMuRQs7MWDrghQE12DtnixsJWDpZizszej9TBJzTv35meLymsefrC7WVyfwV6e7PgCHTUAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJLzXR+A39m8vm595vrubsJJvplAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQycodiftjZM814m3zsfWZ+8eHRX7LBCIREImASAREIiASAZEIiERAJAIiERCJgEh8FzbJIe65RphAJAIiERCJgEgERCIgEgGRCIhEQCQCIhEQiV3YAv7rnmuECUQiIBIBkQiIREAkAiIREImASAREIiASAZHYhW1xzHuuESYQiYBIBEQiIBIBkQiIREAkAiIREImASAREctS7MHuuzgQiERCJgEgERCIgEgGRCIhEQCQCIhEQiYBIpu7C3l8uF3nPzdPn1mfsueYwgUgERCIgEgGRCIhEQCQCIhEQiYBIBEQiIJKpu7CRHdZS+7IR9lydCUQiIBIBkQiIREAkAiIREImASAREIiASAZGsLtZXuz7Dr43sy0b2bnQmEImASAREIiASAZEIiERAJAIiERCJgEgERDL1u7Dn27NF3jPz+zI7tZ+ZQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREMnUXdhM+3Yf439lApEIiERAJAIiERCJgEgERCIgEgGRCIhEQCSL3ZHo3sLjZAKRCIhEQCQCIhEQiYBIBEQiIBIBkQiIREAkB/l/YewPE4hEQCQCIhEQiYBIBEQiIBIBkQiIREAkAiIREImASAREIiASAZEIiERAJAIiERCJgEgERCIgki/27UL4myPxOQAAAABJRU5ErkJggg==" alt="" width="44" height="44" style="vertical-align:middle;margin-right:10px;border-radius:8px;image-rendering:pixelated">Calculadora Rucoy Online</h1>
+<p>Elige tu clase, escribe tu skill y tu meta, y mira el resultado.</p>
+
+<nav><a href="#char">Mi char</a><a href="#skill">Skill</a><a href="#farm">Farm</a><a href="#oro">Oro</a><a href="#mobs">Mobs</a></nav>
+<section data-t="char"><h2>Tu personaje</h2>
+<div class="seg" role="group" aria-label="Clase o skill a entrenar"><button type="button" data-c="m">Kina<small>melee</small></button><button type="button" data-c="d">Pally<small>distancia</small></button><button type="button" data-c="g">Mago<small>magia</small></button><button type="button" data-c="def">Defensa<small>escudo</small></button></div><div hidden><select id="cls"><option value="m">Kina (melee)</option><option value="d">Pally (distancia)</option><option value="g">Mago (magia)</option><option value="def">Defensa</option></select></div>
+<div class="g">
+<label>Level<input id="B" type="number" value="100" min="1"></label>
+<label><span id="lS">Tu skill (sin anillo ni collar)</span><input id="S" type="number" value="100" min="1"></label>
+<label><span id="lT">Skill que quieres</span><input id="T" type="number" value="120"></label>
+<label><span>% que ya llevas del skill <i class="t">[Opcional]</i></span><input id="pct" type="number" value="0" min="0" max="99"></label>
+<label>Ataque del arma training<input id="A" type="number" value="5"></label>
+<label><span>Skill extra por anillo y collar <i class="t">[Opcional]</i></span><input id="X" type="number" value="0"><small>Los void restan: pon negativo</small></label>
+<label>Magia extra del grimorio<input id="gr" type="number" value="0"></label>
+</div></section>
+<div class="hud" data-t="char" id="sum" aria-live="polite"></div>
+<section data-t="char"><h2>Tu día de juego</h2><p class="n">Pon 0 en lo que no uses.</p><div class="g">
+<label>Horas conectado al día<input id="Hc" type="number" value="6" step="any"></label>
+<label>Horas atacando al día<input id="H" type="number" value="4" step="0.5"></label>
+<label><span>Horas en stamina verde <i class="t">[Oficial]</i></span><input id="G" type="number" value="1.5" step="0.5"><small>Stamina de 24 h o más: +50% XP y skill. Jugando a diario no pasa de 2 h</small></label>
+<label><span>Horas de Online Training <i class="t">[Oficial]</i></span><input id="O" type="number" value="1" step="0.5"><small>x2 de skill. Máx. 2 h cada 24 h; gratis ganas 1 h por cada 3 h atacando. No es la botella</small></label>
+<label><span>Horas de Offline (dummies / muñecos) <i class="t">[Oficial] [Opcional]</i></span><input id="F" type="number" value="8" step="0.5"><small>600 de skill por hora sin jugar. Dummies / muñecos (sin flechas ni pociones; tope gratis habitual: 50 h según wiki, revisa tu cuenta)</small></label>
+</div><p class="warn" id="goh" aria-live="polite" hidden></p>
+<details><summary>Saldo de Offline guardado</summary><div class="g">
+<label><span>Saldo offline gratuito (horas) <i class="t">[Opcional]</i></span><input id="bal" type="number" placeholder="vacío = no se acaba"><small>Se le suman 3 h por cada hora atacando</small></label>
+<label>Saldo offline pagado (horas)<input id="balp" type="number" value="" step="any"></label>
+<label>Almacenamiento offline ilimitado<select id="ulm"><option value="">No (tope gratis 50 h)</option><option value="1">Sí</option></select></label>
+</div></details>
+<details><summary>Botellas, eventos, crítico y pérdidas</summary><div class="g">
+<label><span>Minutos al día con botella doble Skill XP <i class="t">[Opcional]</i></span><input id="ms" type="number" value="0"></label>
+<label><span>Minutos al día con botella doble XP (level) <i class="t">[Opcional]</i></span><input id="mx" type="number" value="0"></label>
+<label><span>Evento <i class="t">[Opcional]</i></span><select id="E"><option value="0">Sin evento</option><option value="50">+50%</option><option value="100">Doble (+100%)</option></select></label>
+<label><span>Crítico % <i class="t">[Estimado]</i></span><input id="C" type="number" value="1"></label>
+<label><span>Segundos perdidos al rotar de mob <i class="t">[Estimado]</i></span><input id="rot" type="number" value="30"><small>Exhausted / mob agotado a los 7 min 30 s (cambia de spot; el cooldown exacto varía según reportes). 0 = ignorar</small></label>
+<label>% de tiempo perdido curándote o muriendo (medido por ti)<input id="heal" type="number" value="0"></label>
+</div></details>
+<details><summary>Para expertos: ajustes de las fórmulas</summary><div class="g">
+<label>Multiplicador de crítico<input id="CM" type="number" value="1.05" step="any"><small>Comunidad. Con anillo crítico, rucoycalc usa 3,5% y 1,075</small></label>
+<label>Multiplicador de power<input id="PM" type="number" value="1.5" step="any"><small>Comunidad, no oficial</small></label>
+<label>Ventana de ticks en power (4 mobs)<input id="win" type="number" value="40" step="any"><small>40 (Mims) o 38 (rucoycalc)</small></label>
+<label>Power de mago<select id="mg"><option value="">Sin bono antiguo (hipótesis)</option><option value="old">Con bono antiguo 1,05 y 9/32</option></select></label>
+</div></details>
+</section>
+<p data-t="char"><a class="go" href="#skill">Ver mi skill</a> <a class="go" href="#farm">Ver mi farm</a> <button class="go" id="reset">Restablecer valores</button></p>
+<section data-t="skill"><h2>Cómo entrenas</h2><p class="n">Con esto se elige el mob y se calcula el tiempo.</p><div class="g">
+<label>Cómo entrenas<select id="mode"><option value="1">AFK (1 mob)</option><option value="4">PTrain (4 mobs)</option><option value="3">PTrain (3 mobs)</option><option value="2">PTrain (2 mobs)</option></select></label>
+<label><span>Mob <i class="t">[Opcional]</i></span><select id="mob"></select></label>
+</div><details><summary>Ajustes avanzados</summary><div class="g">
+<label><span>Eficiencia mínima aceptable <i class="t">[Filtro]</i></span><input id="ef" type="number" min="1" max="100" value="90"><small>En %. Es un filtro de la calculadora para descartar mobs, no un multiplicador de XP. Referencia comunitaria: ~11% (1 golpe útil cada 9 o 10)</small></label>
+<label><span>Cómo contar los golpes <i class="t">[Estimado]</i></span><select id="dmin"><option value="1">Regla comunitaria (1 daño cada 10 ataques)</option><option value="">Conservador: solo golpes con daño</option></select><small>Estimación comunitaria no oficial</small></label>
+<label><span>Prioridad al recomendar <i class="t">[Estimado]</i></span><select id="agu"><option value="1">Más eficiencia</option><option value="">Equilibrio</option></select><small>Entre los mobs que pasan tu filtro</small></label>
+<label><span>Defensa a mano (opcional) <i class="t">[Opcional]</i></span><input id="D" type="number"></label>
+<label>Vida del mob manual<input id="HPm" type="number" value="" step="any"></label>
+
+<label><span>Ajuste (opcional) <i class="t">[Opcional]</i></span><input id="K" type="number"><small>Golpes que te cuesta tu nivel de skill completo</small></label>
+<label><span>Curva de skill <i class="t">[Estimado]</i></span><select id="curva2"><option value="1">2,171 desde skill 55 (recomendada)</option><option value="">2,373 (la anterior)</option></select><small>Cambiada tras una prueba en power: distancia 344→345</small></label>
+</div></details></section>
+<section data-t="skill"><h2>Recomendación rápida</h2><p class="n">La mejor opción según tu filtro y la eficiencia estimada. No es una fórmula oficial.</p><div class="hud" id="rec"></div></section>
+<section data-t="skill"><h2>Cálculo detallado</h2><p class="n">Tiempo hasta tu meta y comprobación de un mob concreto.</p><div class="hud" aria-live="polite" id="out"></div>
+<p class="n">La eficiencia es una estimación propia, no un dato oficial: golpes que cuentan × tiempo que pasas atacando (si el mob muere rápido, pierdes más tiempo rotando). La probabilidad de pegar va aparte y es la que usa el filtro de ticks. Según la comunidad, pegar más fuerte no da más XP por golpe: basta dañar 1 vez cada 9 o 10 golpes, sin matar rápido al mob ni agotarlo (7 min 30 s). En power la ventana de 10 ataques incluye los 4 mobs. El modo conservador cuenta solo los golpes con daño.</p>
+<div class="scroll"><table id="tbl"></table></div><div class="g">
+<label><span>Comprobar un mob con power <i class="t">[Opcional]</i></span><select id="cal"><option value="">Elige un mob</option></select><small>Calcula si de verdad puedes; no cambia la recomendación</small></label>
+</div><p id="chk" aria-live="polite"></p></section>
+<section data-t="skill"><h2>Calibración</h2><p class="n">Entrena 15 a 30 min sin bonos, con el mob y modo elegidos en «Cómo entrenas», y anota tus golpes. Escribe /rsession al empezar y /session al terminar para ver la XP de skill ganada.</p><div class="g"><label>Minutos<input id="cm" type="number"></label><label>Golpes que ganaste<input id="ch" type="number"></label></div><button class="go" id="add">Añadir muestra</button><button class="go" id="clr">Borrar todas</button> <button class="go" id="exp">Exportar datos</button><div id="ci"></div></section>
+<section data-t="farm"><h2>Datos básicos</h2><p class="n">Tu arma de farm y tu meta de level.</p><p class="n" id="use" aria-live="polite"></p><div class="g">
+<label>Ataque de tu arma de farm<input id="W" type="number" value="30"><small>Cámbialo por el de tu arma</small></label>
+<label>Level que quieres<input id="L2" type="number" value="110"></label>
+<label><span>% que ya llevas del level <i class="t">[Opcional]</i></span><input id="lp" type="number" value="0" min="0" max="99"></label>
+<label><span>Tu XP por hora sin bonos <i class="t">[Opcional]</i></span><input id="xph" type="number" placeholder="vacío = lo estima sola"><small>Míralo con /session</small></label>
+</div><details><summary>Más opciones de farm</summary><div class="g">
+<label><span>Level máximo de mob que aguantas <i class="t">[Filtro] [Opcional]</i></span><input id="max" type="number" placeholder="vacío = tu level"></label>
+<label>Jugadores en el grupo<select id="grp"><option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option></select></label>
+<label>Mi set de armadura con bono<select id="set"><option value="">Ninguno</option><option value="lagarto">Lizard</option><option value="gargola">Gárgola</option><option value="dragon">Dragón</option><option value="minotauro">Minotauro</option><option value="hielo">Hielo</option><option value="lava">Lava</option><option value="demon">Demon</option></select></label>
+<label><span>Bono XP del set de armadura % <i class="t">[Opcional]</i></span><input id="arm" type="number" value="0"><small>Solo piezas raras o superiores, contra mobs que sueltan ese set</small></label>
+<label><span>Segundos caminando entre mobs <i class="t">[Estimado]</i></span><input id="walk" type="number" value="2" step="0.5"><small>Se usa en level y en oro</small></label>
+</div></details>
+</section>
+<section data-t="farm"><h2>Recomendación rápida</h2><p class="n">Los mobs que más XP dan por hora con golpe normal.</p><div class="hud" id="recf"></div></section>
+<section data-t="farm"><h2>Cálculo detallado</h2><p class="n">Cuánto tardas en llegar al level.</p><div class="hud" id="out2"></div></section>
+<section data-t="oro"><h2>Datos básicos</h2><p class="n">Tu meta de oro, ingresos y gastos.</p><div class="g">
+<label>Cómo calcular<select id="gmode"><option value="mob">Eligiendo un mob</option><option value="own">Con mis datos</option></select></label>
+<label>Oro que quieres juntar<input id="gold" type="number" value="1000000"></label>
+<label data-m="mob">Mob donde te gusta farmear<select id="gmob"></select></label>
+<label data-m="mob">Ataque de tu arma<input id="gW" type="number" placeholder="vacío = la de Farm"></label>
+<label data-m="mob"><span>Oro promedio por kill <i class="t">[Opcional]</i></span><input id="gk" type="number" placeholder="vacío = el de la tabla"></label>
+<label data-m="mob"><span>Venta de loot por hora <i class="t">[Opcional]</i></span><input id="loot" type="number" value="0"></label>
+<label data-m="own">Tu oro por hora<input id="gph" type="number" placeholder="ej. lo que juntas en 1 h"></label>
+<label><span>Gasto por hora (pociones, flechas) <i class="t">[Opcional]</i></span><input id="cost" type="number" value="0"></label>
+</div></section>
+<section data-t="oro"><h2>Recomendación rápida</h2><p class="n">Los 3 mobs que más oro dan, sin contar loot.</p><div id="recg"></div></section>
+<section data-t="oro"><h2>Cálculo detallado</h2><p class="n">Cuánto tardas en juntar tu meta.</p><div class="hud" id="out3"></div></section>
+<section data-t="mobs"><details><summary>Tabla de mobs: level, defensa, vida, XP y oro (s/d = sin dato)</summary><div class="scroll"><table id="mobs"></table></div></details></section>
+<section data-t="mobs"><h2>De dónde salen los datos</h2><p class="n"><b>Revisión: 25/12/2026.</b> Mobs contrastados con la wiki, Rucoy Stats y calculadoras comunitarias; stamina, Online Training y offline según las noticias oficiales. Son de la comunidad o estimados: daño, críticos, power (1,496; mago con otra fórmula), curva de skill, regla de 10 ataques, qué mobs sirven para power y agotamiento. No coinciden las fuentes en la defensa de Minotauro 250 y 275 ni en la XP del Asesino 50. No se calculan muertes.</p><p class="n"><b>v16 (25/12/2026):</b> crítico y power según calculadoras comunitarias (<a href="https://github.com/Mimsqueeze/Mims-Rucoy-Calculator">Mims</a>, <a href="https://github.com/Endofyou/rucoycalc">rucoycalc</a>); XP y grupos según <a href="https://www.rucoystats.com/tables/monsters">Rucoy Stats</a> y <a href="https://rucoy-online.fandom.com/wiki/Monster_List">wiki</a>. ⚠ fuentes en desacuerdo: Lobo XP 18/27; Asesino 50 XP 112/160/240; Ninja vida 160/180; Djinn vida 640/680; Dead Eyes XP 640/740; Gárgola XP 800/1200; Minotauro 250 def. 591/601 y 275 def. 681/691. En grupo se supone que todos hacen tu mismo daño. Solo los mobs del set Gárgola para Djinn y Dead Eyes se vieron en la wiki; el resto de sets se infiere por el nombre.</p><p class="n"><b>Cambios v14:</b> skills separados por clase; farm y oro ya no usan la defensa; calibración por mob y modo (las muestras antiguas no se reutilizan); la XP/h medida no suma armadura otra vez. <b>Oficial:</b> la versión 1.33.0 (julio 2026) añadió grimorios, que suben Magia y sustituyen el daño extra del mago (<a href="https://apps.apple.com/us/app/rucoy-online-mmorpg/id1579578050">App Store</a>). <b>Sin verificar:</b> la fórmula de power de mago puede ser anterior a ese cambio. Armas: <a href="https://rucoy-online.fandom.com/wiki/Wand_List">wiki (comunidad)</a>.</p><p class="n" id="test"></p></section>
+</main><script>
+const M="Rata 1:4:25:5,Rata 3:7:35:8,Cuervo 6:13:40:12,Lobo 9:17:50:18,Escorpión 12:18:50:20,Cobra 13:18:50:22,Gusano 14:19:55:25,Goblin 15:21:60:30,Momia 25:36:80:50,Faraón 35:51:100:75,Asesino 45:71:120:125,Asesino 50:81:140:112,Asesino ninja 55:91:160:200,Arquero esqueleto 80:101:300:270,Zombi 65:106:200:200,Esqueleto 75:121:300:250,Guerrero esqueleto 90:146:375:300,Vampiro 100:171:450:375,Vampiro 110:186:530:430,Drow ranger 125:191:600:530,Drow mago 130:191:600:550,Drow asesino 120:221:620:490,Drow hechicera 140:221:600:620,Drow guerrero 135:246:680:580,Lizard arquero 160:271:650:700,Lizard chamán 170:276:600:740,Dead Eyes 170:276:600:640,Lizard guerrero 150:301:680:640,Djinn 150:301:680:640,Gárgola 190:326:740:800,Cría de dragón 240:331:10000:5500,Lizard capitán 180:361:815:770,Dragón 250:501:20000:11000,Minotauro 225:511:4250:2500,Minotauro 250:591:5000:3000,Guardián dragón 280:626:30000:17000,Minotauro 275:681:5750:3500,Elemental de hielo 300:676:40000:26500,Dragón de hielo 320:726:45000:31000,Yeti 350:826:55000:35000,Alto chamán lizard 190:326:740:800,Lava Golem 375:900:65000:64000,Orthrus 400:1300:75000:76000,Demon 450:1550:100000:250000".split(",").map(s=>s.split(":")).map(a=>[a[0],+a[1],+a[2],+a[3]]);
+const $=i=>document.getElementById(i),n=i=>Math.max(0,+$(i).value||0),f=x=>Math.round(x).toLocaleString("es");
+$("mob").innerHTML='<option value="-1">Recomendado</option>'+M.map((m,i)=>`<option value="${i}">${m[0]} (def ${m[1]})</option>`).join("");
+const k1=s=>Math.pow(s,s/1000+2.373),k2=s=>Math.pow(s,s/1000+2.171),sk=s=>$("curva2").value&&s>54?k1(54)+k2(s)-k2(54):k1(s),lx=l=>Math.pow(l,l/1000+3);
+const dur=h=>!isFinite(h)?"sin avance":h<1?f(Math.ceil(h*60))+" min":f(Math.floor(h))+" h "+Math.floor(h%1*60)+" min";
+const days=d=>!isFinite(d)?"Sin avance":d<=0?"Meta cumplida":d<1?"Menos de 1 día":f(Math.ceil(d))+" días";
+const date=d=>isFinite(d)&&d>0&&d<36500?" (hacia el "+new Date(Date.now()+d*864e5).toLocaleDateString("es")+")":"";
+// A distancia o sin dato: no se recomiendan para power de varios mobs
+const NP=/^(Arquero esqueleto|Drow ranger|Drow mago|Drow hechicera|Lizard arquero|Lizard chamán|Dead Eyes|Alto chamán|Cría de dragón|Dragón|Guardián|Elemental|Yeti|Lava|Orthrus|Demon)/;
+// Un solo campo de skill; cada clase recuerda su skill, % y anillos
+const MEM={},blank=()=>{for(const c of ["m","d","g","def"])MEM[c]={S:"100",pct:"0",X:"0"}};blank();
+let PREV="m",LOF="m";
+const rd=()=>({S:$("S").value,pct:$("pct").value,X:$("X").value}),SK=c=>Math.max(0,+MEM[c].S||0),ofc=()=>$("cls").value==="def"?LOF:$("cls").value;
+const a1=(d,l,h)=>d<=l?(l+h)/2-d:d<h?(h-d)**2/(2*(h-l)):0,p1=(d,l,h)=>h>l?Math.min(1,Math.max(0,(h-d)/(h-l))):+(h>d);
+function eff(def,base,atk,mult){
+ const fm=atk!==undefined,cl=fm?ofc():$("cls").value,B=n("B"),A=atk??n("A");
+ const s=Math.max(0,(base??SK(cl))+(+MEM[cl].X||0)+(cl==="g"?n("gr"):0));
+ const old=mult>1&&cl==="g"&&$("mg").value==="old",k=mult||1,sm=old?1.05:1,bl=old?9*B/32:B/4;
+ const lo=k*(sm*A*s/20+bl),hi=k*(sm*A*s/10+bl),c=Math.min(1,n("C")/100),m=Math.max(1,n("CM"));
+ return{lo,hi,c,m,p:(1-c)*p1(def,lo,hi)+c*p1(def,hi,hi*m)};
+}
+// Crítico (comunidad): daño uniforme entre el máximo y máximo × multiplicador
+const avg=(d,e)=>(1-e.c)*a1(d,e.lo,e.hi)+e.c*a1(d,e.hi,e.hi*e.m);
+const lv=m=>+m[0].match(/\d+$/)[0];
+const DIS=["Lobo 9","Asesino 50","Asesino ninja 55","Djinn 150","Dead Eyes 170","Gárgola 190","Minotauro 250","Minotauro 275"],nm=m=>m[0]+(DIS.includes(m[0])?" ⚠":"");
+const SET={lagarto:["Lizard arquero 160","Lizard chamán 170","Lizard guerrero 150","Lizard capitán 180","Alto chamán lizard 190"],gargola:["Gárgola 190","Djinn 150","Dead Eyes 170"],dragon:["Cría de dragón 240","Dragón 250","Guardián dragón 280"],minotauro:["Minotauro 225","Minotauro 250","Minotauro 275"],hielo:["Elemental de hielo 300","Dragón de hielo 320","Yeti 350"],lava:["Lava Golem 375","Orthrus 400"],demon:["Demon 450"]};
+$("cal").innerHTML+=M.map((m,i)=>`<option value="${i}">${m[0]}</option>`).join("");
+const GD={"Rata 1":4,"Rata 3":5,"Cuervo 6":8,"Lobo 9":10,"Escorpión 12":10,"Cobra 13":12,"Gusano 14":12,"Goblin 15":18,"Momia 25":22,"Faraón 35":29,"Asesino 45":39,"Asesino 50":46,"Asesino ninja 55":54,"Esqueleto 75":80,"Arquero esqueleto 80":90,"Vampiro 100":99,"Vampiro 110":113,"Drow ranger 125":130,"Drow asesino 120":121,"Lizard arquero 160":165,"Lizard capitán 180":175,"Djinn 150":155,"Dead Eyes 170":155,"Gárgola 190":175,"Minotauro 225":200,"Minotauro 250":210,"Zombi 65":60,"Guerrero esqueleto 90":91,"Drow mago 130":141,"Drow guerrero 135":150,"Lizard guerrero 150":155,"Lizard chamán 170":165,"Drow hechicera 140":150,"Alto chamán lizard 190":175};
+$("gmob").innerHTML=M.map((m,i)=>m[2]?`<option value="${i}">${m[0]}</option>`:"").join("");
+$("gmob").value=M.findIndex(m=>m[0]==="Esqueleto 75");
+function goldRate(j,raw){
+ const m=M[j],w=n("gW")||n("W"),dm=avg(m[1],eff(m[1],undefined,w)),g=(!raw&&n("gk"))||GD[m[0]]||0,kills=dm?hf()*3600/(Math.max(1,m[2]/dm)+n("walk")):0;
+ return{m,w,g,kills,gph:kills*g+n("loot")};
+}
+$("mobs").innerHTML="<tr><th>Mob</th><th>Def</th><th>Vida</th><th>XP</th><th>Oro</th></tr>"+M.map(m=>`<tr><td>${nm(m)}</td><td>${m[1]}</td><td>${m[2]?f(m[2]):"s/d"}</td><td>${m[3]?f(m[3]):"s/d"}</td><td>${GD[m[0]]||"s/d"}</td></tr>`).join("");
+function power(){return Math.max(1,n("PM"))}
+// Heurística, no oficial: 1 ataque/s y k mobs independientes por ataque.
+function racha(p,k=1){
+ if(!Number.isFinite(p))return"";
+ const q=(1-Math.max(0,Math.min(1,p)))**k,N=Math.round(Math.min(24,n("H"))*3600);
+ if(q>=1)return`<span class="warn">Con este ataque no haces daño. Solo se podría sostener intercalando otro que sí dañe antes de 10 golpes (sin verificar).</span>`;
+ if(N<9)return"";
+ let s=[1,0,0,0,0,0,0,0,0],r=0;
+ for(let i=0;i<N&&q>0;i++){const v=s.reduce((a,b)=>a+b);r+=s[8]*q;for(let j=8;j;j--)s[j]=s[j-1]*q;s[0]=v*(1-q)}
+ const t=`Riesgo de al menos una racha de 9 o más fallos en ${+(N/3600).toFixed(1)} h de sesión: ${r>.999?"más de 99,9":(r*100).toFixed(1)}%${k>1?` (cada ataque a ${k} mobs)`:""}. Estimación heurística a 1 ataque por segundo.`;
+ return r<.5?`<small>${t}</small>`:`<span class="warn">⚠ ${t}</span>`;
+}
+const minEf=()=>Math.min(100,Math.max(1,n("ef")));
+const util=(p,k=1)=>$("dmin").value?1-(1-Math.max(0,Math.min(1,p)))**(k>1?Math.max(1,Math.round(n("win")*k/4)):10):p;
+// Fracción del tiempo atacando: el mob dura t s (tope 450) y luego pierdes "rot" s
+const rotf=t=>{t=Math.min(450,Math.max(1,t));return t/(t+n("rot"))};
+function picks(k,q){
+ const L=M.map((m,j)=>{const x=eff(m[1],undefined,undefined,k),d=avg(m[1],x),u=util(x.p,q),t=m[2]/d;return{m,j,u,t,r:3600*q*u*rotf(t)*avgC(q,j)}}).filter(o=>o.r>0&&!(q>1&&NP.test(o.m[0])));
+ const ok=L.filter(o=>o.u*100>=minEf()),P=ok.length?ok:L;if(!P.length)return null;
+ const best=[...P].sort((a,b)=>b.r-a.r||lv(a.m)-lv(b.m))[0],low=x=>P.filter(o=>o.r>=x*best.r).sort((a,b)=>lv(a.m)-lv(b.m)||b.r-a.r)[0];
+ return{best,safe:low(.5),bal:low(.9),ok:!!ok.length};
+}
+let BASE=0,LAST,CAL=[];try{CAL=JSON.parse(localStorage.getItem("rucoy14cal"))||[]}catch(_){}
+const key=(q,j)=>[$("cls").value,q,Math.floor(n("B")/25),Math.floor(SK($("cls").value)/10),n("A"),$("dmin").value,j,n("gr"),n("C"),n("CM"),+$("X").value,power(),n("win"),$("mg").value,n("rot"),$("D").value,n("HPm")].join("|");
+const hf=()=>1-Math.min(90,n("heal"))/100,avgC=(q,j)=>{const a=CAL.filter(o=>o.k===key(q,j));return a.length?a.reduce((x,y)=>x+y.r,0)/a.length:hf()};
+const saveC=()=>{try{localStorage.setItem("rucoy14cal",JSON.stringify(CAL))}catch(_){}calc()};
+$("add").onclick=()=>{const r=n("ch")/(BASE*n("cm")/60);if(!(r>.2&&r<3)){$("ci").textContent="Muestra no válida: revisa minutos, golpes, mob y modo.";return}const c=$("cls").value;CAL.push({k:key(LAST.q,LAST.j),r,minutos:n("cm"),golpes:n("ch"),mob:M[LAST.j][0],modo:LAST.q,clase:c,level:n("B"),skill:SK(c),arma:n("A"),anillos:+$("X").value,fecha:new Date().toISOString().slice(0,10)});saveC()};
+$("clr").onclick=()=>{CAL=[];saveC()};
+$("ci").onclick=e=>{const d=e.target.dataset.del;if(d){CAL.splice(+d,1);saveC()}};
+$("exp").onclick=()=>{const l=document.createElement("a");l.href=URL.createObjectURL(new Blob([JSON.stringify({datos:[...document.querySelectorAll("input,select")].map(x=>[x.id,x.value]),skills:MEM,muestras:CAL},null,1)],{type:"application/json"}));l.download="rucoy-datos.json";l.click()};
+function calc(){
+ MEM[PREV]=rd();
+ const isDef=$("cls").value==="def",mobs=+$("mode").value;
+  const km=mobs>1?power():1,manual=$("D").value!=="";
+ let i=+$("mob").value;let none=false;if(i<0){const r=picks(km,mobs);none=!r?.ok;i=r?($("agu").value?r.best:r.bal).j:0}
+ const def=manual?n("D"):M[i][1],e=eff(def,undefined,undefined,km);
+ const ROT=450/(450+n("rot")),cf=avgC(mobs,i),ROTm=manual?(n("HPm")?rotf(n("HPm")/avg(def,e)):ROT):rotf(M[i][2]/avg(def,e));BASE=isDef?3600*Math.min(mobs,2)*ROT:3600*mobs*util(e.p,mobs)*ROTm;const rate=BASE*cf;LAST={q:mobs,j:i};
+ const H=Math.min(16,n("H")),Gm=Math.max(0,Math.min(H,2,(24-1.5*H)/9.5)),G=Math.min(Gm,n("G"));
+  const Oraw=n("O");
+  const O=Math.min(H,2,Oraw),F=Math.min(24-H,n("F"));
+ const av=[];
+ if(n("H")>16)av.push("Más de 16 h al día no se sostiene con la stamina: calculo con 16 h.");
+ if(n("G")>Gm+.001)av.push(`Jugando ${H} h al día solo puedes mantener ${Gm.toFixed(1)} h en verde: calculo con eso.`);
+ if(Oraw>O)av.push(`Online Training llega a ${O} h con tus horas: calculo con eso.`);
+ else if(O>H/3+.001)av.push(`Gratis ganas ${(H/3).toFixed(1)} h de Online Training al día; el resto es de pago.`);
+ if(n("G")+Oraw>H)av.push(`Stamina verde + Online Training (${n("G")+Oraw} h) superan tus ${H} h de juego: revisa que de verdad se solapen.`);
+ if(n("H")>n("Hc"))av.push("Las horas atacando superan las horas conectado: revisa esos dos datos.");
+ if(!$("ulm").value&&n("bal")>50)av.push("Sin almacenamiento ilimitado cuento como máximo 50 h de saldo gratuito.");
+ $("goh").hidden=!av.length;$("goh").textContent=av.join(" ");
+ const boost=H*(1+n("E")/100)+.5*G+O+Math.min(H,n("ms")/60),act=rate*boost,fb=$("ulm").value?n("bal"):Math.min(50,n("bal")),D0=($("bal").value===""&&!n("balp"))||F<=3*H?Infinity:(fb+n("balp"))/(F-3*H),reach=(q,a)=>q<=0?0:q<=(a+600*F)*D0?q/(a+600*F):D0+(q-(a+600*F)*D0)/(a+600*Math.min(F,3*H));
+ const max=n("max")||n("B");
+ const g=Math.min(5,Math.max(1,Math.round(n("grp")))),share=[1,.7,.6,.55,.44][g-1],boostA=o=>o.x*(1+(o.set?n("arm"):0)/100);
+ const top=M.filter(m=>m[2]&&m[3]&&lv(m)<=max).map(m=>{const d=avg(m[1],eff(m[1],undefined,n("W")));return{m,set:!!SET[$("set").value]?.includes(m[0]),x:d?3600/(Math.max(1,m[2]/(d*g))+n("walk"))*m[3]*share*hf():0}}).filter(o=>o.x>0).sort((a,b)=>boostA(b)-boostA(a)).slice(0,3);
+  const S=Math.max(1,Math.floor(SK($("cls").value))),step=sk(S+1)-sk(S),k=n("K")?n("K")/step:1;
+ const need=t=>t>S?k*(sk(t)-sk(S)-step*Math.min(99,n("pct"))/100):0;
+ const T=n("T"),N=need(T),d=reach(N,act);
+ const q=mobs>1?mobs:4;
+ // Defensa [Estimado]: sin el ataque de los mobs, se elige por level
+ const tope=Math.max(1,n("max")||n("B")/2),porLv=M.filter(m=>lv(m)<=tope).sort((a,b)=>lv(b)-lv(a)||b[2]-a[2]);
+ const def1=porLv[0],def2=porLv.find(m=>lv(m)<lv(def1)&&!NP.test(m[0]))||def1;
+ const dcard=(title,q,m,tip)=>{const r=3600*q*ROT*avgC(q,M.indexOf(m));return`<div><h3>${title}</h3><div class="big">${m[0]}</div><div>${N?"Meta en "+days(reach(N,r*boost)).toLowerCase()+".":""}</div><div>${tip}</div></div>`};
+ $("rec").innerHTML=(isDef?`<div class="cards">`+dcard("1 mob · Escudo simple",1,def1,"<b>Pega de vez en cuando:</b> según la comunidad, tras 3 golpes recibidos sin hacer daño dejas de ganar defensa.")+dcard("2 mobs · Doble escudo",2,def2,"<b>Con un escudo</b>, el 2.º golpe de cada segundo usa solo 50% de tu defensa. <b>Con doble escudo</b> (Kina) no puedes atacar: necesitas un compañero que haga daño.")+`</div><div><small>Criterio [Estimado]: el mob más fuerte hasta el «Level máximo de mob que aguantas» de Farm (vacío = la mitad de tu level); con 2 mobs, uno de menor level. No tenemos el ataque de los mobs: pruébalo unos minutos y, si tu vida baja más de lo que recuperas, usa uno más flojo.</small></div>`:"");
+ if(!isDef){const r=picks(km,mobs),c=(t,o,w)=>`<div><h3>${t}</h3><div class="big">${nm(o.m)}</div><div>Eficiencia ${f(o.u*100)}%, el mob dura unos ${f(o.t)} s. ${w}</div>${o.u*100<minEf()?'<span class="warn">Eficiencia insuficiente según tu mínimo.</span>':""}</div>`;
+  $("rec").innerHTML=r?`<div class="cards">`+c("Mayor eficiencia",r.best,"Es el que más rápido te hace subir.")+c("Mayor supervivencia",r.safe,"Es el de menor level que conserva al menos la mitad de ese ritmo.")+c("Equilibrio",r.bal,"Es el de menor level que conserva el 90% de ese ritmo.")+(top[0]?`<div><h3>Mayor XP por hora</h3><div class="big">${nm(top[0].m)}</div><div>${f(boostA(top[0]))} XP/h con tu arma de farm${top[0].set?" y tu set":""}.</div></div>`:"")+`</div><small>Supervivencia estimada por level: no hay datos del ataque de los mobs.</small>`:"Con este ataque no haces daño a ningún mob."}
+ $("recf").innerHTML=(top.length?`<div>Con golpe normal, tus mejores mobs:</div>`+top.map((o,k)=>`<div>${k+1}. <b>${nm(o.m)}</b>${o.set?" (tu set)":""}: unas ${f(o.x)} XP por hora sin bonos</div>`).join(""):"<div>Para farmear level: con ese ataque no le haces daño a ningún mob.</div>");
+ let extra="";
+ if(!isDef){
+  const nx=M.filter(m=>m[1]>def&&!(mobs>1&&NP.test(m[0]))).sort((a,b)=>a[1]-b[1])[0];
+  if(nx){let s=S;while(s<2000&&util(eff(nx[1],s,undefined,km).p,mobs)*100<minEf())s++;if(s<2000)extra+=`<div>Siguiente monstruo: ${nx[0]}. Te faltan ${f(s-S)} de skill para llegar al ${minEf()}% del filtro de ticks.</div>`}
+ }
+ $("out").innerHTML=`<div class="big">${days(d)}</div>
+ <div>${T>S?`Para skill ${f(T)}${date(d)}`:`Pon en Mi char una meta mayor que ${S} para ver el tiempo.`}</div>
+ ${N?`<div>Juego activo: ${dur(d*H)}. Seguido y sin bonos: ${dur(N/rate)}.</div>`:""}
+ <div>${isDef?"Defensa: calculado con golpes constantes":(manual?"Monstruo manual":M[i][0])+": eficiencia "+f(util(e.p,mobs)*ROTm*100)+"%, pegas "+(e.p*100).toFixed(1)+"%, "+"daño "+f(Math.max(0,e.lo-def))+" a "+f(Math.floor(Math.max(0,e.hi-def)))}</div>
+ ${!isDef&&(e.p<=0||none&&!manual)?"<div class=warn>Ningún mob sirve así: baja el filtro de ticks o usa más ataque.</div>":""}${!isDef&&minEf()<11?"<div class=warn>Con menos de 11% (1 de cada 9) la comunidad considera que el entrenamiento no rinde.</div>":""}${!isDef&&mobs>1&&!manual&&NP.test(M[i][0])?"<div class=warn>Ese mob ataca a distancia o no hay dato: no cuentes con juntar varios para power.</div>":""}${isDef?"":racha(e.p,mobs)}${extra}`;
+ $("tbl").innerHTML="<tr><th>Skill</th><th>Tiempo real</th></tr>"+[...new Set([S+1,S+5,S+10,T])].filter(t=>t>S).sort((a,b)=>a-b).map(t=>`<tr><td>${t}</td><td>${days(reach(need(t),act))}</td></tr>`).join("");
+ const B=Math.max(1,n("B")),L=n("L2"),X=L>B?lx(L)-lx(B)-(lx(B+1)-lx(B))*Math.min(99,n("lp"))/100:0;
+ const arm=!n("xph")&&top[0]?.set?n("arm"):0;
+ const base=n("xph")||(top[0]?top[0].x:0),xd=base*(H*(1+(n("E")+arm)/100)+.5*G+Math.min(H,n("mx")/60)),d2=X?X/xd:0;
+ const ap=[["sin bonos",base*H],["evento +",base*H*n("E")/100],["stamina verde +",base*.5*G],["botella XP +",base*Math.min(H,n("mx")/60)],["armadura +",base*H*arm/100]];
+ $("out2").innerHTML=`<div class="big">${days(d2)}</div><div>${f(X)} XP hasta nivel ${f(L)}${date(d2)}</div><div>Juego activo: ${dur(d2*H)}, a ${f(base)} XP/h sin bonos${n("xph")?"":" (estimado con el mob #1)"}</div><div><small>XP por día: ${ap.map(([t,v])=>t+" "+f(v)).join("; ")}. Total: ${f(xd)}.${n("arm")&&!arm?" No sumo armadura: tu XP/h medida puede incluirla, o ese mob no da ese bono.":""}</small></div>`;
+  const own=$("gmode").value==="own";
+ document.querySelectorAll("[data-m]").forEach(x=>x.hidden=x.dataset.m!==(own?"own":"mob"));
+ const r=own?{gph:n("gph")}:goldRate(+$("gmob").value),net=r.gph-n("cost"),gh=net>0?n("gold")/net:Infinity;
+ const why=own?(r.gph?"Tu gasto es igual o mayor que lo que ganas.":"Escribe tu oro por hora."):!r.kills?"Con ese ataque no le haces daño a este mob.":!r.g?"No tenemos el oro de este mob: escribe el oro promedio por kill.":"Tu gasto es igual o mayor que lo que ganas.";
+ $("out3").innerHTML=net>0&&(own||(r.kills&&r.g))?`<div class="big">${f(net)} de oro/h</div><div>Para juntar ${f(n("gold"))}: ${dur(gh)} de juego, ${days(gh/H).toLowerCase()} a tu ritmo.</div>${own?"":`<div>${r.m[0]}: unos ${f(r.kills)} kills por hora, ${f(r.g)} de oro cada uno, con arma de ataque ${r.w}.</div>`}<div><small>Aproximado. No incluye bonos ni loot que no escribas.</small></div>`:`<div>${why}</div>`;
+ const c=$("cal").value;$("chk").innerHTML="";
+ if(c!==""&&!isDef){const np=NP.test(M[c][0])?"<span class=\"warn\">Ataca a distancia o no hay dato: no sirve para juntar varios en power.</span>":"";const m=M[c],k=power(),x=eff(m[1],undefined,undefined,k),min=minEf();let s=S;while(s<2000&&util(eff(m[1],s,undefined,k).p,mobs>1?mobs:4)*100<min)s++;
+  $("chk").innerHTML=`<b>${util(x.p,mobs>1?mobs:4)*100>=min?"Sí puedes":x.p>0?"Aún no te conviene":"No puedes"}: ${m[0]}</b> (defensa ${m[1]}). Daño máximo ${f(Math.floor(Math.max(0,x.hi-m[1])))}, crítico ${f(Math.floor(Math.max(0,x.hi*x.m-m[1])))}; pegas ${(x.p*100).toFixed(1)}%, eficiencia ${f(util(x.p,mobs>1?mobs:4)*rotf(m[2]/avg(m[1],x))*100)}%.${util(x.p,mobs>1?mobs:4)*100<min&&s<2000?` Para llegar al ${f(min)}% necesitas skill ${f(s)}.`:""}${np}${racha(x.p,mobs>1?mobs:4)}`}
+ $("recg").innerHTML=M.map((m,j)=>goldRate(j,1)).filter(r=>r.kills&&r.g&&+r.m[0].match(/\d+$/)[0]<=max).sort((a,b)=>b.gph-a.gph).slice(0,3).map((r,k)=>`<div>${k+1}. <b>${r.m[0]}</b>: ${f(r.gph-n("loot")-n("cost"))} de oro/h, sin contar loot</div>`).join("")||"Sin datos: sube el ataque o el level.";
+ $("ci").innerHTML=`<p>Factor para este caso: ${cf.toFixed(2)} (observado / teórico).</p>`+CAL.map((o,x)=>`<div>${o.fecha}, ${o.mob}, ${o.modo} mob(s), skill ${o.skill}: ${((o.r-1)*100).toFixed(0)}% vs teoría ${LAST&&o.k===key(LAST.q,LAST.j)?"":"(otra configuración, no se aplica)"} <button data-del="${x}">Eliminar</button></div>`).join("");
+ const NC={m:"melee",d:"distancia",g:"magia",def:"defensa"},cs=$("cls").value,os=ofc();
+ document.querySelectorAll("[data-c]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.c===cs));
+ $("lS").textContent=`Tu skill de ${NC[cs]} (sin anillo ni collar)`;$("lT").textContent=`Skill de ${NC[cs]} que quieres`;
+ $("gr").closest("label").hidden=os!=="g";$("A").closest("label").hidden=isDef;
+ $("use").textContent=`Farm y oro usan tu skill de ${NC[os]}: ${SK(os)}.`+(isDef?" Para cambiarlo, toca Kina, Pally o Mago en Mi char.":"");
+ $("sum").innerHTML=`<div class="big">${T>S?days(d):"Pon una meta mayor"}</div><div>${T>S?`para subir tu ${NC[cs]} de ${S} a ${f(T)}${isDef?"":`, con ${$("mode").selectedOptions[0].text} en ${nm(M[i])}`}. `:""}${none&&!isDef?"Ojo: ningún mob llega a tu eficiencia mínima. ":""}${T>S&&rate>0?`<br>Atacando sin parar: ${dur(N/rate)} sin bonos, ${dur(N/rate/3)} con Online Training y botella. `:""}<a href="#skill">Ver el detalle</a></div>`;
+ try{localStorage.setItem("rucoy17mem",JSON.stringify({MEM,LOF}))}catch(_){}
+ try{localStorage.setItem("rucoy2",JSON.stringify([...document.querySelectorAll("input,select")].map(x=>[x.id,x.value])))}catch(_){}
+}
+const EL=[...document.querySelectorAll("input,select")],DEF=EL.map(x=>x.value);
+$("reset").onclick=()=>{try{localStorage.removeItem("rucoy2");localStorage.removeItem("rucoy17mem")}catch(_){}blank();PREV=LOF="m";EL.forEach((x,i)=>x.value=DEF[i]);calc()};
+try{JSON.parse(localStorage.getItem("rucoy2")||"[]").forEach(([i,v])=>{if($(i)&&!(i==="pm"&&(v==="2.4"||v==="1.55")))$(i).value=v})}catch(_){}
+try{const s=JSON.parse(localStorage.getItem("rucoy17mem")),v=Object.fromEntries(JSON.parse(localStorage.getItem("rucoy2")||"[]"));
+ if(s){Object.assign(MEM,s.MEM);LOF=s.LOF}
+ else if(v.cls){let old=true;for(const[c,k]of[["m","Sm"],["d","Sd"],["g","Sg"],["def","Sdef"]])if(v[k]){MEM[c].S=v[k];old=false}
+  if(old&&v.S)MEM[v.cls].S=v.S;MEM[v.cls].pct=v.pct||"0";MEM[v.cls].X=v.X||"0";if(v.fc){LOF=v.fc;if(v.cls==="def")MEM[v.fc].X=v.FX||"0"}}
+}catch(_){}
+const load=c=>{for(const[k,x]of Object.entries(MEM[c]))$(k).value=x;PREV=c;if(c!=="def")LOF=c};
+load($("cls").value);
+document.querySelectorAll("[data-c]").forEach(b=>b.onclick=()=>{MEM[PREV]=rd();$("cls").value=b.dataset.c;load(b.dataset.c);calc()});
+function show(){
+ const t=["skill","farm","oro","mobs"].includes(location.hash.slice(1))?location.hash.slice(1):"char";
+ document.querySelectorAll("[data-t]").forEach(x=>x.hidden=x.dataset.t!==t);
+ document.querySelectorAll("nav a").forEach(a=>a.hash==="#"+t?a.setAttribute("aria-current","page"):a.removeAttribute("aria-current"));
+ scrollTo(0,0);
+}
+$("ef").onchange=()=>{$("ef").value=minEf();calc()};
+addEventListener("hashchange",show);document.addEventListener("input",calc);calc();show();
+const I=[...Array(200).keys()],E0={lo:50,hi:100,c:.01,m:1.05};
+$("test").textContent="Autodiagnóstico: "+[["más defensa no sube el daño",I.every(d=>avg(d+1,E0)<=avg(d,E0))],["más ataque no baja la eficiencia",I.every(a=>eff(100,100,a+1).p>=eff(100,100,a).p)],["más skill no baja la eficiencia",I.every(k=>eff(300,k+1,20).p>=eff(300,k,20).p)]].map(([t,o])=>(o?"✓ ":"✗ ")+t).join("; ");
+</script></body></html>
